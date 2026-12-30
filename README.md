@@ -14,10 +14,13 @@ This repository contains practical projects and exercises developed during my le
 
 | Project | Description |
 |---|---|
-| Calculator | Basic mathematical operations |
-| Temperature Converter | Temperature conversion |
-| Registration System | Data registration and management |
-| Guessing Game | Number guessing game |
+| [Largest and smallest of three numbers](maior-e-menor-de-tres-numeros) | Compares three numbers using conditionals |
+
+Projects in their own repositories:
+
+- [Inventory System](https://github.com/alvesvincius042-crypto/sistema-de-estoque): desktop app with Tkinter and MySQL
+- [Interactive Calculator](https://github.com/alvesvincius042-crypto/calculadora-interativa-python): menu-based calculator
+- [Arithmetic Progression](https://github.com/alvesvincius042-crypto/progressao-aritmetica-python): shows the terms of a progression
 
 ## Goals
 
